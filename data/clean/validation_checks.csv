@@ -1,0 +1,31 @@
+Check,Result,Detail
+Table 6.13: every State/UT matches the lookup,Pass,37 rows; unmatched: none
+"Table 6.13: 36 States/UTs plus India, no duplicates",Pass,"37 rows, 37 unique"
+Table 6.15: every State/UT matches the lookup,Pass,37 rows; unmatched: none
+"Table 6.15: 36 States/UTs plus India, no duplicates",Pass,"37 rows, 37 unique"
+Table 2.2: every State/UT matches the lookup,Pass,37 rows; unmatched: none
+"Table 2.2: 36 States/UTs plus India, no duplicates",Pass,"37 rows, 37 unique"
+Table 2.5: every State/UT matches the lookup,Pass,37 rows; unmatched: none
+"Table 2.5: 36 States/UTs plus India, no duplicates",Pass,"37 rows, 37 unique"
+RS Q1131: every State/UT matches the lookup,Pass,37 rows; unmatched: none
+"RS Q1131: 36 States/UTs plus India, no duplicates",Pass,"37 rows, 37 unique"
+LS Q5964: every State/UT matches the lookup,Pass,37 rows; unmatched: none
+"LS Q5964: 36 States/UTs plus India, no duplicates",Pass,"37 rows, 37 unique"
+Table 6.13: no blank cells,Pass,0 blank cells
+Table 6.15: no blank cells,Pass,0 blank cells
+Table 2.2: no blank cells,Pass,0 blank cells
+Table 2.5: no blank cells,Pass,0 blank cells
+RS Q1131: no blank cells,Pass,0 blank cells
+LS Q5964: no blank cells,Pass,0 blank cells
+Dropout: values between 0 and 100,Pass,"min 0.0, max 29.5"
+2024-25 secondary dropout agrees in two Parliament answers,Pass,37 of 37 rows identical
+Table 6.13: Total lies between Boys and Girls (0.1 rounding allowed),Pass,0 cases
+"Exact 0.0 dropout values (2025-26, Total)",Flagged,"19 State/UT-level values are exactly 0.0 (14 primary, 5 upper primary)"
+Secondary dropout: year-to-year change of more than 10 points,Flagged,"4 States/UTs: Bihar (18.7), West Bengal (14.5), Jharkhand (11.7), Meghalaya (10.7)"
+Retention: values between 0 and 100,Pass,"min 18.1, max 100.0"
+Retention: values capped at exactly 100.0,Flagged,17 values in 10 States/UTs
+Retention: never rises at a later stage,Flagged,7 cases: Kerala (Class 8); Kerala (Class 10); Ladakh (Class 10); Lakshadweep (Class 10); Punjab (Class 8); Tamil Nadu (Class 8); West Bengal (Class 8)
+Social groups: values between 0 and 100,Pass,"2 values are exactly 0.0: Chandigarh ST, Delhi ST"
+Table 2.2 and Table 2.5 report the same number of schools,Pass,37 of 37 rows match
+Facilities: count never exceeds total schools,Pass,0 cases
+PTR equals enrolment divided by teachers (rounded),Pass,largest difference 0

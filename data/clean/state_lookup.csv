@@ -1,0 +1,38 @@
+State,Code,Region,Type,Tile_Col,Tile_Row,Is_National
+Andaman and Nicobar Islands,AN,Islands,UT,5,7,False
+Andhra Pradesh,AP,South,State,2,6,False
+Arunachal Pradesh,AR,North-East,State,8,3,False
+Assam,AS,North-East,State,6,4,False
+Bihar,BR,East,State,4,3,False
+Chandigarh,CH,North,UT,4,1,False
+Chhattisgarh,CG,Central,State,2,4,False
+Dadra and Nagar Haveli and Daman and Diu,DN,West,UT,0,4,False
+Delhi,DL,North,UT,3,2,False
+Goa,GA,West,State,0,5,False
+Gujarat,GJ,West,State,0,3,False
+Haryana,HR,North,State,2,2,False
+Himachal Pradesh,HP,North,State,3,1,False
+Jammu and Kashmir,JK,North,UT,3,0,False
+Jharkhand,JH,East,State,3,4,False
+Karnataka,KA,South,State,1,5,False
+Kerala,KL,South,State,1,6,False
+Ladakh,LA,North,UT,4,0,False
+Lakshadweep,LD,Islands,UT,0,7,False
+Madhya Pradesh,MP,Central,State,2,3,False
+Maharashtra,MH,West,State,1,4,False
+Manipur,MN,North-East,State,7,5,False
+Meghalaya,ML,North-East,State,5,5,False
+Mizoram,MZ,North-East,State,7,6,False
+Nagaland,NL,North-East,State,7,4,False
+Odisha,OD,East,State,3,5,False
+Puducherry,PY,South,UT,3,7,False
+Punjab,PB,North,State,2,1,False
+Rajasthan,RJ,North,State,1,2,False
+Sikkim,SK,North-East,State,5,3,False
+Tamil Nadu,TN,South,State,2,7,False
+Telangana,TG,South,State,2,5,False
+Tripura,TR,North-East,State,6,6,False
+Uttar Pradesh,UP,Central,State,3,3,False
+Uttarakhand,UK,Central,State,4,2,False
+West Bengal,WB,East,State,4,4,False
+India,IN,All-India,National,,,True
